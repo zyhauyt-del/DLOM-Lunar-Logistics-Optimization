@@ -6,7 +6,7 @@
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![MCM/ICM](https://img.shields.io/badge/MCM%2FICM-2026%20Problem%20B-orange.svg)]()
 
-2026 MCM/ICM Problem B | Team #2611337
+2026 MCM/ICM Problem B 
 
 ---
 
