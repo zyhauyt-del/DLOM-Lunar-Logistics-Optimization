@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+dlom_env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output images (generated at runtime, not versioned)
+output/*.png
+output/*.jpg
+output/*.pdf
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env
